@@ -1,15 +1,20 @@
 {
   "name": "prolabpre",
   "version": "1.0.0",
-  "description": "",
+  "description": "Gestor de productos CLI con FakeStoreAPI",
   "main": "index.js",
+  "type": "module",
   "scripts": {
     "start": "node index.js"
   },
-  "keywords": [],
+  "keywords": [
+    "node",
+    "cli",
+    "fakestoreapi",
+    "productos"
+  ],
   "author": "",
   "license": "ISC",
-  "type": "module",
   "dependencies": {
     "node-fetch": "^3.3.2"
   }
